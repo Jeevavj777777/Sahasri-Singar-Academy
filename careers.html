@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sahasri Singar Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="container">
+        <a class="logo" href="index.html" aria-label="Sahasri Singar Academy Home"><img src="assets/ssa-logo.png" alt="Sahasri Singar Academy logo" /><span class="sr-only">Sahasri Singar Academy</span></a>
+        <nav class="nav" aria-label="Primary">
+          <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="primaryMenu" aria-label="Toggle navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+          <ul id="primaryMenu" class="nav-menu">
+            <li><a href="programs.html">Programs</a></li>
+            <li class="has-submenu">
+              <a href="fees.html" class="dropdown-trigger">
+                <span>Courses</span>
+                <span class="caret" aria-hidden="true">
+                  <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 256 256" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,48,88H208a8,8,0,0,1,5.66,13.66Z"></path></svg>
+                </span>
+              </a>
+              <ul class="submenu mega" aria-label="Courses submenu">
+                <li>
+                  <a href="courses.html" class="menu-card">
+                    <span class="mi">📘</span>
+                    <span>
+                      <strong>Courses</strong>
+                      <p>Browse CA, CMA, and CS categories.</p>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="fees.html" class="menu-card">
+                    <span class="mi">₹</span>
+                    <span>
+                      <strong>Fees</strong>
+                      <p>CA | CMA | CS — Offline and Online fees.</p>
+                    </span>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="about.html">Why us</a></li>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </nav>
+        <div class="nav-cta">
+          <a class="btn btn-primary" href="login.html">Login</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="container">
+        <h1>Careers</h1>
+        <p>Build the future of education with us.</p>
+      </div>
+    </section>
+
+    <main class="section">
+      <div class="container">
+        <div class="cards-grid">
+          <article class="card" data-reveal>
+            <h3>Frontend Engineer</h3>
+            <p>Create delightful learning experiences on the web.</p>
+            <ul class="card-points">
+              <li>React, TypeScript, Accessibility</li>
+              <li>Remote-friendly</li>
+              <li>Competitive package</li>
+            </ul>
+            <a class="link" href="contact.html">Apply →</a>
+          </article>
+          <article class="card" data-reveal>
+            <h3>Content Engineer</h3>
+            <p>Craft hands-on projects and curricula.</p>
+            <ul class="card-points">
+              <li>JavaScript, CSS, pedagogy</li>
+              <li>Remote-friendly</li>
+              <li>Mentor-led team</li>
+            </ul>
+            <a class="link" href="contact.html">Apply →</a>
+          </article>
+          <article class="card" data-reveal>
+            <h3>Community Manager</h3>
+            <p>Grow and support our learner community.</p>
+            <ul class="card-points">
+              <li>Events, moderation, feedback</li>
+              <li>Remote-friendly</li>
+              <li>Impact-driven</li>
+            </ul>
+            <a class="link" href="contact.html">Apply →</a>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="logo" href="index.html"><img src="assets/ssa-logo.png" alt="Sahasri Singar Academy logo" /><span class="sr-only">Sahasri Singar Academy</span></a>
+          <p>Learn faster. Build smarter.</p>
+        </div>
+        <nav aria-label="Footer">
+          <ul>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+          </ul>
+        </nav>
+        <div class="social">
+          <a aria-label="Twitter" href="#" title="Twitter">𝕏</a>
+          <a aria-label="YouTube" href="#" title="YouTube">▶</a>
+          <a aria-label="GitHub" href="#" title="GitHub">{ }</a>
+        </div>
+      </div>
+      <div class="container tiny">
+        <small>© <span id="year"></span> EduClever. All rights reserved.</small>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
+

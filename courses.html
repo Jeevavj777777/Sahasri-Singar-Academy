@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sahasri Singar Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="container">
+        <a class="logo" href="index.html" aria-label="Sahasri Singar Academy Home"><img src="assets/ssa-logo.png" alt="Sahasri Singar Academy logo" /><span class="sr-only">Sahasri Singar Academy</span></a>
+        <nav class="nav" aria-label="Primary">
+          <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="primaryMenu" aria-label="Toggle navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+          <ul id="primaryMenu" class="nav-menu">
+            <li><a href="programs.html">Programs</a></li>
+            <li class="has-submenu">
+              <a href="fees.html" class="dropdown-trigger ant-dropdown-trigger cursor-pointer  flex items-center gap-1 hover:text-secondary hover:font-semibold text-primary">
+                <span>Courses</span>
+                <span class="transition-transform duration-300 caret" aria-hidden="true">
+                  <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 256 256" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,48,88H208a8,8,0,0,1,5.66,13.66Z"></path></svg>
+                </span>
+              </a>
+              <ul class="submenu mega" aria-label="Courses submenu">
+                <li>
+                  <a href="courses.html" class="menu-card">
+                    <span class="mi">📘</span>
+                    <span>
+                      <strong>Courses</strong>
+                      <p>Browse CA, CMA, and CS categories.</p>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="fees.html" class="menu-card">
+                    <span class="mi">₹</span>
+                    <span>
+                      <strong>Fees</strong>
+                      <p>CA | CMA | CS — Offline and Online fees.</p>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="free-lectures.html" class="menu-card">
+                    <span class="mi">▶</span>
+                    <span>
+                      <strong>Free Lectures</strong>
+                      <p>Topic list and school subjects.</p>
+                    </span>
+                  </a>
+                </li>
+              </ul>
+            </li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="about.html">Why us</a></li>
+            <li><a href="community.html">Community</a></li>
+          </ul>
+        </nav>
+        <div class="nav-cta">
+          <a class="btn btn-primary" href="login.html">Login</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="page-hero" id="top">
+      <div class="container">
+        <h1>Courses</h1>
+        <p>CA • CMA • CS classes — live (Google Meet), face to face (Trichy), recorded (YouTube)</p>
+      </div>
+    </section>
+
+    <main class="section">
+      <div class="container">
+        
+        <div class="course-grid">
+          <article class="course" data-reveal>
+            <span class="badge">New</span>
+            <h3>CA Foundation</h3>
+            <p>Upcoming batches — foundational concepts and exam prep.</p>
+            <div class="meta"><span>Schedule</span> • <span>Foundation</span></div>
+          </article>
+          <article class="course" data-reveal>
+            <h3>CMA Inter</h3>
+            <p>Free classes announced for June 2025 exam cycle.</p>
+            <div class="meta"><span>Exam: Jun 2025</span> • <span>Intermediate</span></div>
+          </article>
+          <article class="course" data-reveal>
+            <h3>CMA Final</h3>
+            <p>Intensive finish-up with problem practice and tests.</p>
+            <div class="meta"><span>Exam: Jun 2025</span> • <span>Advanced</span></div>
+          </article>
+          <article class="course" data-reveal>
+            <h3>CS Executive</h3>
+            <p>Concept focus, revisions, and regular tests.</p>
+            <div class="meta"><span>Schedule</span> • <span>Executive</span></div>
+          </article>
+        </div>
+        <div class="section-head left" style="margin-top:32px;">
+          <h2>CA | CMA | CS Classes</h2>
+          <p>Your Success! Our Pride!</p>
+        </div>
+        <div class="cards-grid">
+          <article class="card" data-reveal><h3>1. Financial Accounting</h3><p>Core concepts and problem practice.</p></article>
+          <article class="card" data-reveal><h3>1A. Company Accounts</h3><p>Corporate financial statements and analysis.</p></article>
+          <article class="card" data-reveal><h3>1B. Accounting Standards</h3><p>Ind AS/AS overview and applications.</p></article>
+          <article class="card" data-reveal><h3>2. Direct Taxation (Income Tax)</h3><p>Residence, heads of income, and computation.</p></article>
+          <article class="card" data-reveal><h3>3. Goods and Services Tax (GST)</h3><p>Supply, ITC, returns, and procedures.</p></article>
+          <article class="card" data-reveal><h3>4. Customs Act</h3><p>Valuation, import/export procedures.</p></article>
+          <article class="card" data-reveal><h3>5. Cost and Management Accounting</h3><p>Costing methods, budgets, variance.</p></article>
+          <article class="card" data-reveal><h3>6. Financial Management</h3><p>Working capital, capital budgeting, risk.</p></article>
+          <article class="card" data-reveal><h3>6A. Time Value of Money</h3><p>NPV, IRR, annuities, discounting.</p></article>
+          <article class="card" data-reveal><h3>7. Strategic Financial Management</h3><p>Portfolio theory, derivatives, forex.</p></article>
+          <article class="card" data-reveal><h3>8. Mathematics</h3><p>Essential math for commerce and finance.</p></article>
+          <article class="card" data-reveal><h3>9. Formula Derivation</h3><p>Concept-first derivations for recall.</p></article>
+          <article class="card" data-reveal><h3>10. Calculator Tricks</h3><p>Speed techniques for exams.</p></article>
+          <article class="card" data-reveal><h3>11. Economics</h3><p>Micro, macro, markets, and policy.</p></article>
+          <article class="card" data-reveal><h3>12. Subject FAQ</h3><p>Common questions answered.</p></article>
+        </div>
+
+        <div class="section-head left" style="margin-top:32px;">
+          <h2>School Subjects</h2>
+          <p>Tamil Nadu State Board & CBSE</p>
+        </div>
+        <div class="cards-grid">
+          <article class="card" data-reveal><h3>TNSB +1 Accounting</h3><p>First year accounting fundamentals.</p></article>
+          <article class="card" data-reveal><h3>TNSB +2 Accounting</h3><p>Advanced problems and exam prep.</p></article>
+          <article class="card" data-reveal><h3>CBSE +1 Accounting</h3><p>CBSE syllabus-aligned sessions.</p></article>
+        </div>
+
+        <div class="section-head left" style="margin-top:32px;">
+          <h2>Self Help Lectures</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="card" data-reveal><h3>Be Happy</h3><p>Mindset and motivation for study success.</p></article>
+        </div>
+
+
+        <div id="cs" class="section-head left" style="margin-top:32px;">
+          <h3 style="margin:0">CS (Only Videos)</h3>
+          <p style="margin:4px 0 0">Video access programs</p>
+        </div>
+        <div class="cards-grid">
+          <article class="card" data-reveal>
+            <h3>CSEET</h3>
+            <p>Business Communication, Legal Aptitude, Logical Reasoning, Economics, Current Affairs.</p>
+            <a class="link" href="https://singaracademy.blogspot.com/p/cs.html" target="_blank" rel="noopener">See playlists →</a>
+          </article>
+          <article class="card" data-reveal>
+            <h3>CS EP 1</h3>
+            <p>JIGL, Company Law, Setting up of Business, Direct & Indirect Tax Laws.</p>
+            <a class="link" href="https://singaracademy.blogspot.com/p/cs.html" target="_blank" rel="noopener">See playlists →</a>
+          </article>
+          <article class="card" data-reveal>
+            <h3>CS EP 2</h3>
+            <p>Corporate & Management Accounting, Securities Law, EBCL, FSM.</p>
+            <a class="link" href="https://singaracademy.blogspot.com/p/cs.html" target="_blank" rel="noopener">See playlists →</a>
+          </article>
+          <article class="card" data-reveal>
+            <h3>CS PP 1 • PP 2 • PP 3</h3>
+            <p>Governance, Advanced Tax, DPA, Secretarial Audit, Restructuring, Disputes, Listings, Electives.</p>
+            <a class="link" href="https://singaracademy.blogspot.com/p/cs.html" target="_blank" rel="noopener">See playlists →</a>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="logo" href="index.html"><img src="assets/ssa-logo.png" alt="Sahasri Singar Academy logo" /><span class="sr-only">Sahasri Singar Academy</span></a>
+          <p>CA | CMA | CS Classes. Face to face (Trichy), Online (Google Meet), Recorded (YouTube).</p>
+          <div class="social">
+            <a aria-label="Twitter" href="#" title="Twitter">𝕏</a>
+            <a aria-label="YouTube" href="#" title="YouTube">▶</a>
+            <a aria-label="GitHub" href="#" title="GitHub">{ }</a>
+          </div>
+        </div>
+        <div>
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="courses.html">CA Foundation</a></li>
+            <li><a href="courses.html">CMA Inter</a></li>
+            <li><a href="courses.html">CMA Final</a></li>
+            <li><a href="courses.html">CS Executive</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>About</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="community.html">Free Lectures</a></li>
+            
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Follow us</h4>
+          <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container tiny">
+        <small>© <span id="year"></span> Sahasri Singar Academy. All rights reserved.</small>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
+
